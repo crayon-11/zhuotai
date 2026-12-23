@@ -1,0 +1,208 @@
+export type Locale = "zh" | "en";
+
+export interface BilingualText {
+  zh: string;
+  en: string;
+}
+
+export const dictionary = {
+  brand: {
+    name: { zh: "卓泰五金", en: "Zhuotai Precision" },
+    fullName: {
+      zh: "深圳市卓泰五金制品有限公司",
+      en: "Zhuotai Precision Mold & Casting Technology Co., Ltd.",
+    },
+    tagline: {
+      zh: "精密模具 · 缝纫机配件 · 脱蜡模智造专家",
+      en: "Precision Molds · Sewing Machine Parts · Lost-Wax Tooling",
+    },
+  },
+  nav: {
+    home: { zh: "首页", en: "Home" },
+    products: { zh: "产品中心", en: "Products" },
+    solutions: { zh: "工艺方案", en: "Solutions" },
+    cases: { zh: "客户案例", en: "Case Studies" },
+    about: { zh: "关于卓泰", en: "About Us" },
+    news: { zh: "技术洞察", en: "Insights" },
+    contact: { zh: "联系打样", en: "Contact & Quote" },
+    searchPlaceholder: { zh: "搜索模具、缝纫机配件、脱蜡模或案例...", en: "Search molds, sewing parts, lost-wax dies, cases..." },
+    searchShort: { zh: "站内检索", en: "Search" },
+    requestQuote: { zh: "预约打样 / 询价", en: "Request Quote" },
+    megaProductsTitle: { zh: "核心产品矩阵", en: "Core Product Matrix" },
+    megaSolutionsTitle: { zh: "工程与制造工艺", en: "Engineering & Process Solutions" },
+    viewAllProducts: { zh: "浏览全部产品", en: "View All Products" },
+    viewAllSolutions: { zh: "查看工艺与解决方案", en: "Explore Solutions" },
+  },
+  home: {
+    heroBadge: {
+      zh: "ISO 9001 质量体系认证 · ±0.003mm 微米级加工精度",
+      en: "ISO 9001 Certified · ±0.003mm Micron-Level Machining",
+    },
+    heroTitle: {
+      zh: "赋能精密模具与脱蜡铸造，驱动缝制装备核心零部件升级",
+      en: "Precision Molds & Lost-Wax Tooling Driving Core Sewing Machine Components",
+    },
+    heroSubtitle: {
+      zh: "卓泰五金深耕高精度模具开发、工业缝纫机耐磨配件及硅溶胶脱蜡模制造，提供从模流仿真、五轴 CNC 加工、真空热处理到三坐标全检的一站式交付。",
+      en: "Specializing in precision tooling, wear-resistant industrial sewing machine parts, and silica-sol lost-wax dies—delivering end-to-end engineering from simulation and 5-axis CNC to vacuum heat treatment and CMM inspection.",
+    },
+    heroPrimaryCta: { zh: "探索产品矩阵", en: "Explore Products" },
+    heroSecondaryCta: { zh: "图纸评估与打样", en: "Submit Drawing / Quote" },
+    heroStat1Label: { zh: "模具加工重复精度", en: "Tooling Repeatability" },
+    heroStat2Label: { zh: "脱蜡模具年交付量", en: "Annual Dies Delivered" },
+    heroStat3Label: { zh: "缝制配件耐磨寿命", en: "Parts Wear Life" },
+    metricsTitle: { zh: "可量化的精密制造实力", en: "Measurable Precision Manufacturing" },
+    productsSectionBadge: { zh: "三大核心业务板块", en: "Core Business Pillars" },
+    productsSectionTitle: {
+      zh: "模具设计、脱蜡铸造与缝纫机配件垂直整合",
+      en: "Vertically Integrated Mold, Lost-Wax & Sewing Parts",
+    },
+    productsSectionDesc: {
+      zh: "覆盖压蜡模、注塑/压铸模及高转速缝制精密零部件，缩短新品研发与量产爬坡周期 35% 以上。",
+      en: "From wax injection dies and multi-cavity molds to high-RPM sewing machine components, accelerating time-to-production by over 35%.",
+    },
+    industriesBadge: { zh: "重点应用领域", en: "Key Applications" },
+    industriesTitle: {
+      zh: "深度服务全球缝制设备与高端工业制造",
+      en: "Serving Global Sewing Equipment & Precision Industries",
+    },
+    workflowBadge: { zh: "全流程闭环制造", en: "Closed-Loop Engineering" },
+    workflowTitle: {
+      zh: "从 3D 图纸到精密成品的标准化工程链路",
+      en: "Standardized Workflow from 3D CAD to Inspected Parts",
+    },
+    casesBadge: { zh: "客户成功验证", en: "Proven Track Record" },
+    casesTitle: {
+      zh: "与行业领军企业共同突破良率与寿命瓶颈",
+      en: "Partnering with Industry Leaders on Yield & Durability",
+    },
+    testimonialsTitle: { zh: "客户工程团队评价", en: "What Engineering Teams Say" },
+    newsBadge: { zh: "技术专栏与动态", en: "Technical Insights & News" },
+    newsTitle: { zh: "模具工艺前沿与企业动态", en: "Mold Engineering Insights & Company News" },
+    ctaBannerTitle: {
+      zh: "有新产品开模、缝纫机配件定制或脱蜡模优化需求？",
+      en: "Planning New Tooling, Sewing Parts OEM, or Lost-Wax Optimization?",
+    },
+    ctaBannerDesc: {
+      zh: "上传或描述您的图纸规格（STEP / IGES / CAD），我们的模具总工将在 24 小时内提供 DFM 可制造性评估与阶梯报价。",
+      en: "Share your STEP/IGES/CAD requirements and our senior tooling engineers will deliver a DFM assessment and itemized quote within 24 hours.",
+    },
+    ctaBannerBtn: { zh: "立即预约技术评估", en: "Schedule Technical Review" },
+  },
+  products: {
+    pageTitle: { zh: "产品与制造中心", en: "Products & Tooling Center" },
+    pageSubtitle: {
+      zh: "涵盖高精度脱蜡模（压蜡模）、工业缝纫机核心配件、注塑/压铸精密模具及熔模精铸毛坯成品。",
+      en: "Precision lost-wax dies, industrial sewing machine components, injection/die-casting molds, and investment-cast machined parts.",
+    },
+    allCategories: { zh: "全部产品", en: "All Products" },
+    catMolds: { zh: "精密模具", en: "Precision Molds" },
+    catSewing: { zh: "缝纫机配件", en: "Sewing Parts" },
+    catLostWax: { zh: "脱蜡模与精铸", en: "Lost-Wax & Casting" },
+    searchPlaceholder: { zh: "按名称、材质或编号筛选...", en: "Filter by name, alloy, or SKU..." },
+    addToCompare: { zh: "加入对比", en: "Compare" },
+    addedToCompare: { zh: "已加入对比", en: "Comparing" },
+    compareBarTitle: { zh: "规格对比清单", en: "Spec Comparison" },
+    compareNow: { zh: "立即对比参数", en: "Compare Specs" },
+    clearCompare: { zh: "清空", en: "Clear" },
+    viewDetails: { zh: "查看规格详情", en: "View Specs" },
+    requestSample: { zh: "申请打样 / 询价", en: "Request Quote / Sample" },
+    downloadDatasheet: { zh: "查看工艺参数单", en: "View Technical Datasheet" },
+    specsTitle: { zh: "核心技术参数规格", en: "Technical Specifications" },
+    highlightsTitle: { zh: "核心工艺亮点", en: "Engineering Highlights" },
+    applicationsTitle: { zh: "典型应用场景", en: "Typical Applications" },
+    backToList: { zh: "返回产品列表", en: "Back to Products" },
+    emptyState: { zh: "暂无匹配该筛选条件的产品", en: "No products match the current filters." },
+  },
+  solutions: {
+    pageTitle: { zh: "工艺与行业解决方案", en: "Engineering & Process Solutions" },
+    pageSubtitle: {
+      zh: "针对复杂异形件脱蜡铸造、高转速缝纫机传动摩擦副及多腔精密模具寿命难题，提供系统级工程方案。",
+      en: "System-level engineering for complex investment casting tooling, high-RPM sewing wear parts, and long-life multi-cavity molds.",
+    },
+    painPoints: { zh: "行业痛点", en: "Industry Challenges" },
+    architecture: { zh: "工艺实施路径", en: "Engineering Workflow" },
+    recommendedProducts: { zh: "关联推荐产品", en: "Recommended Tooling & Parts" },
+    expectedRoi: { zh: "预期交付成效", en: "Expected Outcomes" },
+    consultSolution: { zh: "咨询该工艺方案", en: "Consult on This Solution" },
+  },
+  cases: {
+    pageTitle: { zh: "客户成功案例", en: "Customer Case Studies" },
+    pageSubtitle: {
+      zh: "真实量产数据验证：帮助缝制设备主机厂与精密工业客户显著提升零件一致性与模具寿命。",
+      en: "Production-proven results helping sewing OEMs and industrial manufacturers boost part consistency and tool life.",
+    },
+    allIndustries: { zh: "全部行业", en: "All Industries" },
+    challenge: { zh: "项目背景与挑战", en: "Background & Challenge" },
+    solution: { zh: "卓泰实施方案", en: "Zhuotai Engineering Approach" },
+    results: { zh: "量化交付成效", en: "Measurable Results" },
+    readCase: { zh: "查看案例详情", en: "Read Case Study" },
+    backToCases: { zh: "返回案例列表", en: "Back to Cases" },
+  },
+  about: {
+    pageTitle: { zh: "关于卓泰五金", en: "About Zhuotai Precision" },
+    pageSubtitle: {
+      zh: "专注精密模具、脱蜡模开发与缝纫机精密配件智造，打造高可靠性工业零部件供应链底座。",
+      en: "Dedicated to precision molds, lost-wax dies, and sewing machine components—building a resilient precision manufacturing supply chain.",
+    },
+    missionTitle: { zh: "以微米级工艺标准，铸就工业装备持久可靠性", en: "Micron-Level Craftsmanship for Enduring Industrial Reliability" },
+    timelineTitle: { zh: "发展历程与技术里程碑", en: "Milestones & Growth" },
+    teamTitle: { zh: "核心工程与管理团队", en: "Engineering & Leadership Team" },
+    certsTitle: { zh: "质量体系与资质认证", en: "Certifications & Patents" },
+    equipmentTitle: { zh: "核心加工与检测装备矩阵", en: "Machining & Metrology Capabilities" },
+  },
+  news: {
+    pageTitle: { zh: "技术洞察与企业动态", en: "Technical Insights & News" },
+    pageSubtitle: {
+      zh: "分享脱蜡模缩水率控制、缝纫机旋梭热处理工艺、五轴精密加工实践及公司最新动态。",
+      en: "In-depth guides on wax die shrinkage compensation, sewing hook heat treatment, 5-axis machining, and company updates.",
+    },
+    allNews: { zh: "全部文章", en: "All" },
+    catCompany: { zh: "公司动态", en: "Company News" },
+    catTech: { zh: "工艺专栏", en: "Tech Guides" },
+    catWhitepaper: { zh: "行业洞察", en: "Industry Insights" },
+    minRead: { zh: "分钟阅读", en: "min read" },
+    readMore: { zh: "阅读全文", en: "Read Article" },
+    backToNews: { zh: "返回技术洞察", en: "Back to Insights" },
+    relatedNews: { zh: "相关延伸阅读", en: "Related Articles" },
+  },
+  contact: {
+    pageTitle: { zh: "联系我们与图纸询价", en: "Contact & Engineering Quote" },
+    pageSubtitle: {
+      zh: "欢迎预约工厂考察、申请缝纫机配件免费试样或提交 3D 图纸进行开模可行性评估。",
+      en: "Schedule a plant tour, request sewing machine part samples, or submit your 3D CAD specs for tooling feasibility review.",
+    },
+    formTitle: { zh: "提交工程询价 / 预约打样", en: "Submit Inquiry / Request Sample" },
+    inquiryType: { zh: "咨询类型", en: "Inquiry Type" },
+    nameLabel: { zh: "您的姓名", en: "Full Name" },
+    companyLabel: { zh: "公司名称", en: "Company Name" },
+    phoneLabel: { zh: "联系电话", en: "Phone Number" },
+    emailLabel: { zh: "企业邮箱", en: "Business Email" },
+    productInterest: { zh: "意向产品或工艺", en: "Interested Product / Process" },
+    messageLabel: { zh: "需求描述（材质、年用量、公差要求或图纸格式）", en: "Project Details (Material, Annual Volume, Tolerance, CAD Format)" },
+    submitBtn: { zh: "提交评估申请", en: "Submit Engineering Request" },
+    submitting: { zh: "正在生成工单...", en: "Submitting..." },
+    successTitle: { zh: "已收到您的工程询价申请", en: "Engineering Inquiry Received" },
+    successDesc: {
+      zh: "系统已为您分配专属工艺跟进编号，我们的模具工程师将在 24 小时内与您联系。",
+      en: "Your inquiry has been logged with a tracking ticket. Our tooling engineer will reach out within 24 hours.",
+    },
+    submitAnother: { zh: "继续提交新需求", en: "Submit Another Request" },
+    officesTitle: { zh: "生产基地与服务网点", en: "Manufacturing Bases & Offices" },
+    copySuccess: { zh: "已复制", en: "Copied" },
+  },
+  footer: {
+    newsletterTitle: { zh: "订阅模具工艺通讯", en: "Subscribe to Engineering Briefs" },
+    newsletterDesc: {
+      zh: "每月获取脱蜡模设计指南、热处理耐磨数据与新品目录更新。",
+      en: "Monthly updates on lost-wax tooling guides, wear-resistance benchmarks, and new catalogs.",
+    },
+    newsletterPlaceholder: { zh: "输入您的企业邮箱", en: "Enter your work email" },
+    newsletterBtn: { zh: "立即订阅", en: "Subscribe" },
+    newsletterThanks: { zh: "订阅成功！工艺资料已备妥。", en: "Subscribed! Welcome to Zhuotai Precision briefs." },
+    rights: {
+      zh: "© 2026 深圳市卓泰五金制品有限公司 版权所有",
+      en: "© 2026 Zhuotai Precision Mold & Casting Technology Co., Ltd. All rights reserved.",
+    },
+  },
+} as const;
